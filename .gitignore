@@ -1,0 +1,15 @@
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+*.uvguix.*
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.crf
+*.dep
+*.lst
+*.bak
+*.Bak
